@@ -1,5 +1,14 @@
 # AiNetCodeNavigator — C# navigation and assembly export tools
 
+> [!WARNING]
+> ### ⚠️ OBSOLETE / ARCHIVED
+>
+> **This project is no longer maintained and has been archived.**
+>
+> **Why:** There is no evidence that it adds measurable value with current frontier models and agents (Anthropic/Claude, OpenAI/Codex). If it did, the frontier AI vendors would already have built it into their own tools.
+>
+> To read decompiled .NET code, see [AiNetDecompiler](https://github.com/RalfHuesing/AiNetDecompiler).
+
 AiNetCodeNavigator provides a local, read-only MCP server for C# source code and compiled .NET assemblies, plus a separate offline assembly exporter. Connect an installed server to an MCP client to find declarations, read implementations, trace static relationships, and explore decompiled libraries.
 
 ## Start with an installed server
